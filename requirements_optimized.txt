@@ -1,0 +1,22 @@
+# Requirements optimisés pour latence minimale
+faster-whisper==0.10.0
+webrtcvad==2.0.10
+soundfile==0.12.1
+numpy==1.24.3
+librosa==0.10.1
+spacy==3.7.2
+requests==2.31.0
+
+# Modèle SpaCy léger (à installer séparément)
+# python -m spacy download fr_core_news_sm
+
+# Dépendances système requises :
+# - pico2wave (libttspico-utils)
+# - sox
+# - ffmpeg (optionnel pour la version complète)
+
+# Installation système Ubuntu/Debian :
+# sudo apt-get update
+# sudo apt-get install -y libttspico-utils sox
+# sudo apt-get install -y python3-dev portaudio19-dev  # Pour soundfile
+# sudo apt-get install -y build-essential  # Pour compiler les extensions C
